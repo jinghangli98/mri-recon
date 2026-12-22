@@ -17,9 +17,7 @@ Use Python 3.10 or later in a virtual environment. On Linux or macOS, run
 ```bash
 git clone https://github.com/jinghangli98/mri-recon.git
 cd mri-recon
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install .
+pip install -e .
 mri-recon --help
 ```
 

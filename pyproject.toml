@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mri-recon"
+version = "0.1.0"
+description = "Reconstruct Siemens TWIX and multi-coil HDF5 k-space into NIfTI images"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "nibabel",
+    "h5py",
+    "pymapVBVD>=0.6.1",
+    "torch>=2,<2.11",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+n4 = ["SimpleITK"]
+cs = ["sigpy", "PyWavelets"]
+prostate = ["scikit-image"]
+test = ["pytest"]
+
+[project.scripts]
+mri-recon = "mri_recon.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mri_recon", "mri_recon.*"]
+namespaces = false

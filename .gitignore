@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+data/
+outputs/
+*.dat
+*.h5
+*.hdf5
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.npz
